@@ -1,0 +1,111 @@
+2027 Southeast Asia GTM & Revenue Operations Scaling Playbook
+Version: 1.0 (2027 Regional Operating Blueprint)
+Scope: Philippines Market Expansion & Southeast Asia RevOps Standardization
+Timeframe: Q1–Q4 2027
+Audience: Sales (SDR/AE), Solutions Engineering, Channel/Partnerships, Legal, Delivery, Customer Success, and RevOps
+
+1. Playbook Charter & Operating Thesis
+1.1 Purpose & Problem Statement
+This playbook defines the repeatable operating system required to scale Southeast Asia go-to-market (GTM) execution in 2027, with a primary focus on accelerating expansion in the Philippines.
+We are solving three core operational constraints that currently limit revenue velocity:
+1.	Extended Sales Cycles (45 Days Avg): Reduces seller capacity and delays cash conversion, with 60% of all delays concentrated in technical scoping.
+2.	CRM & Handoff Fragmentation: Disconnected workflows between Business Development, Solutions, and Delivery rely on individual heroics rather than enforced stage gates.
+3.	Manual Account Research: Lowers rep productivity, weakens lead response speed (currently 7 days), and dilutes effort across low-probability accounts.
+1.2 Scaling Thesis & Core Operating Principles
+We scale through operating discipline before commercial volume. Rather than adding broad top-of-funnel noise or linear headcount, we execute four principles:
+•	System Quality Over Heroics: Every funnel stage has one accountable owner, one entry threshold, one output standard, and one escalation path.
+•	Focus Before Volume: Seller and solutions time is concentrated on scored, high-fit enterprise accounts in BFSI, Telco, and BPO.
+•	AI for Throughput, Humans for Judgment: AI automates account enrichment, meeting prep, and CRM logging; humans own qualification, solution architecture, and relationship building.
+•	Onboarding Is Part of Growth: Post-sale execution is governed with the same rigor as pipeline generation to protect Net Revenue Retention (NRR).
+1.3 2027 North Star Targets
+Strategic Objective	Current Baseline	Year-End 2027 Target
+Enterprise Sales Cycle Length	45 Days	32 Days (-29%)
+Qualified Pipeline Growth	Baseline	+40% YoY
+Lead-to-Meeting Response Speed	7 Days	48 Hours
+Partner-Sourced Pipeline Share	Ad-hoc / Minimal	20% of New Pipeline
+Net Revenue Retention (NRR)	Variable	92%+
+Quarterly Forecast Accuracy (Secondary)	68%	88%
+1.3 2027 North Star Targets
+Export to Sheets
+
+2. Ideal Customer Profile (ICP) & Account Segmentation Rules
+2.1 Philippine Target Market Prioritization
+Expansion in the Philippines is governed by account quality rather than broad territory coverage. Target accounts are concentrated in three core enterprise verticals: BFSI, Telecommunications, and BPO.
+2.2 Tier-1 Account Scoring Matrix
+Before investing meaningful SDR, AE, or Solutions capacity, every target account must be scored across five dimensions:
+1.	Revenue Potential: Estimated Annual Contract Value (ACV) and multi-year expansion upside.
+2.	Strategic Fit: Alignment with core regional solution capabilities and proven Singapore/SEA use cases.
+3.	Speed to Value: Urgency of the business trigger and short-term budget availability.
+4.	Implementation Complexity: Technical readiness and delivery resource requirements (low friction = higher score).
+5.	Stakeholder Access: Confirmed path to economic buyers and technical decision-makers.
+•	Disqualification Guardrail: Opportunities lacking a confirmed business use case or realistic stakeholder access do not advance past Qualification.
+
+3. End-to-End Lifecycle & Stage-Gate Architecture
+3.1 Master Commercial Workflow & Ownership
+No deal may advance in the CRM without meeting the mandatory exit standard for its current stage.
+Funnel Stage	Primary Owner	Supporting Roles	Mandatory Entry / Exit Standard (Gate)
+1. Account Prioritization	Strategy & Ops + Sales Leadership	RevOps	Account logged with completed Tiering Scorecard (BFSI, Telco, BPO).
+2. Lead Research & Enrichment	SDR / AI Workflow	RevOps	Automated enrichment, buying-signal summary, and target contact map populated.
+3. Qualification	SDR + AE	—	Standard discovery notes logged; ICP fit verified; Lead-to-meeting SLA: ≤ 48 hrs.
+4. Technical Scoping (Primary Bottleneck)	Solutions Engineering	AE	Entry: Confirmed use case + stakeholder map.
+Exit: Pre-approved proposal template + passed Technical QA Checklist.
+5. Commercial Review	AE	Legal, Finance	Deal-desk approval rules satisfied; pricing and redlines logged.
+6. Closed-Won Handoff	AE + Delivery	Solutions	Complete CRM Implementation Readiness Package signed off before kickoff.
+7. Onboarding (First 90 Days)	Delivery + Customer Success	Solutions	90-Day Onboarding Checklist executed with milestone sign-offs.
+8. Health & QBRs	Customer Success + RevOps	AE	Automated Client Health Score active; standardized QBR deck delivered quarterly.
+3.1 Master Commercial Workflow & Ownership
+Export to Sheets
+
+4. Motion-Specific Execution Plays
+Play 1: AI-Enabled Prospecting & RevOps Automation
+•	Objective: Save ≥ 6 hours per rep per week and compress lead-to-meeting time from 7 days to 48 hours.
+•	Execution Steps:
+1.	Run AI account-intelligence workflows on Tier-1 accounts to enrich firmographics and summarize buying signals.
+2.	Auto-generate standardized pre-call research briefs prior to discovery meetings.
+3.	Use AI-assisted CRM structuring to log call notes and trigger automated opportunity hygiene alerts for missing stage fields.
+Play 2: Technical Scoping & Proposal Acceleration
+•	Objective: Eliminate the bottleneck responsible for 60% of current deal delays.
+•	Execution Steps:
+1.	Enforce Gate 3: Solutions Engineering rejects scoping requests missing documented discovery notes, a confirmed use case, and a stakeholder map.
+2.	Deploy Pre-Approved Assets: AEs and Solutions build quotes exclusively from modular, pre-approved proposal templates.
+3.	Run Technical QA Gate: Every proposal passes a standardized Technical QA Checklist before commercial release to prevent downstream delivery surprises.
+Play 3: Channel & Partner Ecosystem Motion (Q3 Launch)
+•	Objective: Generate 20% of new pipeline via partners without adding linear direct-sales headcount.
+•	Execution Steps:
+1.	Onboard local Philippine partners/agents through a standardized enablement track (product certification, ICP qualification rules, and transparent commission tiers).
+2.	Enforce mandatory CRM deal registration to prevent channel conflict.
+3.	Govern all partner-sourced deals using the exact same stage-gate criteria, technical QA checks, and handoff packages as direct deals.
+Play 4: Post-Sale Handoff & 90-Day Onboarding (Q4 Rollout)
+•	Objective: Achieve 92%+ NRR and prevent cross-border execution variance.
+•	Execution Steps:
+1.	Zero-Gap Handoff: AE and Solutions complete the CRM Implementation Readiness Package within 48 hours of Closed-Won.
+2.	90-Day Onboarding Checklist: Delivery and CS track standardized activation milestones during the first 90 days.
+3.	Proactive Health & QBRs: Monitor automated client health scores and run standardized QBRs to surface expansion opportunities and feed 2028 capacity planning.
+
+5. Quarterly Execution Roadmap & First 90-Day Action Plan
+5.1 Phased 2027 Rollout
+•	Q1 — Diagnostic & Territory Segmentation: Audit 2026 win/loss data and stage conversion drop-offs. Map and score all Tier-1 Philippine accounts (BFSI, Telco, BPO). Launch baseline conversion and cycle-time dashboard.
+•	Q2 — AI Prospecting & RevOps Automation: Deploy AI enrichment, meeting prep briefs, and CRM hygiene workflows. Enforce cross-functional SLAs across SDR, AE, Solutions, Legal, and Delivery. Roll out proposal templates and Technical QA gate.
+•	Q3 — Channel & Partner Enablement: Launch partner onboarding playbook, certification, commission structure, and deal registration rules. Integrate partner pipeline into weekly executive KPI reviews.
+•	Q4 — Retention & QBR Standardization: Launch automated client health scoring, 90-day onboarding checklists, and standardized QBRs. Conduct year-end operational post-mortem to lock 2028 headcount and capacity models.
+5.2 Immediate Execution Checklist (Days 1–90)
+•	Days 1–30 (Fact Base & Scoring):
+o	[ ] Complete 2026 win/loss and stage-aging diagnostic.
+o	[ ] Finalize and approve the Tier-1 Account Scoring Matrix.
+o	[ ] Publish baseline funnel conversion and cycle-time metrics.
+•	Days 31–60 (Automation & SLAs):
+o	[ ] Launch AI account enrichment and call-summary workflows in CRM.
+o	[ ] Lock mandatory stage-entry criteria in CRM (block stage skipping).
+o	[ ] Ratify cross-functional response SLAs (including 48-hour lead response).
+•	Days 61–90 (Standardization & Visibility):
+o	[ ] Deploy pre-approved proposal templates and Technical QA Checklist.
+o	[ ] Enforce Closed-Won CRM handoff package to Delivery.
+o	[ ] Go live with the unified Weekly Executive KPI Dashboard.
+
+6. Governance, KPI Scorecard & Guardrails
+6.1 Master KPI Scorecard
+KPI Area	Core Metric	Operational Purpose
+Pipeline Creation	Qualified Pipeline Growth (+40%)	Measures expansion quality, not raw lead volume.
+6.1 Master KPI Scorecard
+Export to Sheets
+
